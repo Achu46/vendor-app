@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "LabourBook Partner",
+    "slug": "vendor-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.LabourBook.vendorapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6b58369a-ac2a-4ac8-b285-67eb30e7af06"
+      }
+    },
+    "owner": "mohamed_asfaque",
+    "plugins": [
+      "expo-font",
+      "expo-secure-store"
+    ]
+  }
+}
